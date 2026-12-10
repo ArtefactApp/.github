@@ -49,7 +49,7 @@ It is the next version of [ClearPDF](https://github.com/ArtefactApp/Artefact/tre
 - **Engine.** Rust. The PDF crates (`pdfcraft-*`) and the mobile bridge `artefact-mobile` are built into one native library, `libartefact.so`, which the app loads through [UniFFI](https://github.com/mozilla/uniffi-rs). Word, PowerPoint, Excel and image work go through the WordCraft, DeckCraft, GridCraft and LightCraft engines by [storytold](https://github.com/storytold). The app never parses a document itself; it asks the engine.
 - **App.** Kotlin and Jetpack Compose, with liquid-glass surfaces and Material 3 Expressive motion.
 - **Text recognition.** On-device OCR with models bundled in the app.
-- **Platform.** Android 10 (API 29) or newer. Nine languages: English, Arabic, German, Spanish, French, Italian, Portuguese (Brazil and Portugal) and Russian.
+- **Platform.** Android 10 (API 29) or newer. Eleven languages: English, Arabic, German, Spanish, French, Italian, Portuguese (Brazil and Portugal), Russian, Simplified Chinese and Vietnamese.
 - **Offline by rule.** CI fails any build whose APK requests `INTERNET`.
 
 The code guide is [CODE.md](https://github.com/ArtefactApp/Artefact/blob/main/CODE.md), and the design guide is [DESIGN.md](https://github.com/ArtefactApp/Artefact/blob/main/DESIGN.md).
